@@ -1,0 +1,21 @@
+{
+  "name": "cryptomero-create-bsc-token",
+  "version": "1.5.0",
+  "description": "No-code BEP-20 token creator on BNB Smart Chain (BSC): Solidity contracts with PancakeSwap V2 market opening and PinkLock liquidity lock.",
+  "license": "MIT",
+  "homepage": "https://cryptomero.com/en/create-bep20-token-bnb-chain-bsc/",
+  "keywords": ["bnb-chain", "bsc", "bnb-smart-chain", "bep20", "token-creator", "pancakeswap", "pinklock", "solidity"],
+  "private": true,
+  "scripts": {
+    "compile": "node scripts/compile.js",
+    "verify:onchain": "node scripts/compare-onchain.js",
+    "hardhat:compile": "hardhat compile"
+  },
+  "devDependencies": {
+    "hardhat": "^2.22.0",
+    "solc": "0.8.19"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

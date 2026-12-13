@@ -1,0 +1,58 @@
+{
+  "project": "Cryptomero BEP-20 Token Creator",
+  "website": "https://cryptomero.com/en/create-bep20-token-bnb-chain-bsc/",
+  "ecosystem": "BNB Chain",
+  "defaultNetwork": "bsc",
+  "networks": {
+    "bsc": {
+      "name": "BNB Smart Chain Mainnet",
+      "chainId": 56,
+      "chainIdHex": "0x38",
+      "nativeCurrency": { "name": "BNB", "symbol": "BNB", "decimals": 18 },
+      "rpcUrls": [
+        "https://bsc-dataseed.bnbchain.org",
+        "https://bsc-dataseed1.defibit.io",
+        "https://bsc.publicnode.com"
+      ],
+      "explorer": "https://bscscan.com",
+      "contracts": {
+        "pancakeSwapV2Router": "0x10ED43C718714eb63d5aA57B78B54704E256024E",
+        "pancakeSwapV2Factory": "0xcA143Ce32Fe78f1f7019d7d551a6402fC5350c73",
+        "wbnb": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+        "pinkLockV2": "0x407993575c91ce7643a4d4cCACc9A98c36eE1BBE"
+      }
+    },
+    "bscTestnet": {
+      "name": "BNB Smart Chain Testnet",
+      "chainId": 97,
+      "chainIdHex": "0x61",
+      "nativeCurrency": { "name": "tBNB", "symbol": "tBNB", "decimals": 18 },
+      "rpcUrls": [
+        "https://data-seed-prebsc-1-s1.bnbchain.org:8545",
+        "https://data-seed-prebsc-2-s1.bnbchain.org:8545",
+        "https://bsc-testnet-dataseed.bnbchain.org"
+      ],
+      "explorer": "https://testnet.bscscan.com",
+      "contracts": {
+        "pancakeSwapV2Router": "0xD99D1c33F9fC3444f8101754aBC46c52416550D1",
+        "pancakeSwapV2Factory": "0x6725F303b657a9451d8BA641348b6761A6CC7a17",
+        "wbnb": "0xae13d989daC2f0dEbFf460aC112a837C89BAa7cd",
+        "pinkLock": "0x5E5b9bE5fd939c578ABE5800a90C566eeEbA44a5"
+      }
+    }
+  },
+  "compiler": {
+    "solc": "0.8.19",
+    "optimizer": { "enabled": true, "runs": 200 },
+    "evmVersion": "paris"
+  },
+  "templates": {
+    "CTBToken": "contracts/CTBToken.sol — fixed-supply BEP-20, no owner, no mint, no tax",
+    "CTBMulti": "contracts/CTBMulti.sol — BEP-20 with optional mint, burn, pause, blacklist, anti-whale limits, trading switch, buy/sell/transfer taxes and BNB rewards"
+  },
+  "referenceDeployments": {
+    "bsc": {
+      "CTBMulti": "0x39Cc93B1047a6E947A4Bb5576CDafc4DC2770Ddc"
+    }
+  }
+}
